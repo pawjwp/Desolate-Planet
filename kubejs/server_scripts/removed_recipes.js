@@ -4,6 +4,7 @@ ServerEvents.recipes(event => {
         'ad_astra:smelting/copper_ingot_from_smelting_glacio_copper_ore',
         'create:splashing/ice',
         'enderio:iron_gear',
+        'hardcorequesting:book',
         'industrialforegoing:diamond_gear',
         'industrialforegoing:gold_gear',
         'industrialforegoing:iron_gear',
