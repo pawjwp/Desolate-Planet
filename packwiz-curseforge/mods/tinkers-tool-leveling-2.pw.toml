@@ -1,13 +1,13 @@
 name = "Tinkers Tool Leveling 2"
-filename = "tleveling-1.1.1-1.20.1.jar"
+filename = "tleveling-1.3.0-1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "ed4935521d3e066459676f4296693d4ea9746069"
+hash = "98352cc18e8334ef007f016034854c00284ebc73"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8073853
+file-id = 9271588
 project-id = 1088354

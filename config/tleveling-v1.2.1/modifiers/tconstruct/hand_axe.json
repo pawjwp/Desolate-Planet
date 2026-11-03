@@ -1,0 +1,83 @@
+{
+  "values": [
+    {
+      "item": "tconstruct:hand_axe",
+      "source": [
+        "tleveling:break_block",
+        "tleveling:damage_entity"
+      ],
+      "modifiers": [
+        {
+          "modifier": "tconstruct:airborne",
+          "weight": 3,
+          "max": 5,
+          "exceptions": [],
+          "message": "You\u0027ve grown so familiar with the swing of your axe that even with your feet off the ground, your strikes land cleanly. The air beneath you no longer hinders your swing. (+1 Airborne)"
+        },
+        {
+          "modifier": "tconstruct:haste",
+          "weight": 16,
+          "max": 5,
+          "exceptions": [],
+          "message": "With countless strikes, you have mastered the balance of your axe. Your swings come faster now, with stone and earth giving way before you can even register the impact. (+1 Haste)"
+        },
+        {
+          "modifier": "tconstruct:magnetic",
+          "weight": 3,
+          "max": 1,
+          "exceptions": [],
+          "message": "After breaking countless blocks, your axe has begun to hum with a quiet pull. Debris is drawn toward you now, rather than scattering to the ground. (+1 Magnetic)"
+        },
+        {
+          "modifier": "tconstruct:maintained",
+          "weight": 3,
+          "max": 3,
+          "exceptions": [],
+          "message": "You have meticulously maintained your axe, and your careful attention has paid off. As long as it stays in good repair, your mining will be swifter. (+1 Maintained)"
+        },
+        {
+          "modifier": "tconstruct:momentum",
+          "weight": 3,
+          "max": 5,
+          "exceptions": [],
+          "message": "You have learned the rhythm of your axe, each swing feeding into the next with greater ease. Every block you shatter quickens the next swing, building a cadence that grows faster the longer you keep mining. (+1 Momentum)"
+        },
+        {
+          "modifier": "tconstruct:preserved",
+          "weight": 3,
+          "max": 3,
+          "exceptions": [],
+          "message": "Through careful use and growing familiarity, you\u0027ve learned to work with the grain of your axe rather than against it. It holds together longer now, and mends more easily. (+1 Preserved)"
+        },
+        {
+          "modifier": "tconstruct:reinforced",
+          "weight": 8,
+          "max": 5,
+          "exceptions": [],
+          "message": "Long hours of use have tempered your axe beyond how it was forged. Its edge holds firmer now, less likely to wear with each strike you land. (+1 Reinforced)"
+        },
+        {
+          "modifier": "tconstruct:sharpness",
+          "weight": 3,
+          "max": 5,
+          "exceptions": [],
+          "message": "Countless swings have honed your technique, and your axe\u0027s edge along with it. It cuts deeper now, every hit landing harder. (+1 Sharpness)"
+        },
+        {
+          "modifier": "tconstruct:smite",
+          "weight": 2,
+          "max": 5,
+          "exceptions": [],
+          "message": "Combat against the risen dead has anointed your axe with a sense of holy purpose. It now strikes the undead with a newfound fury. (+1 Smite)"
+        },
+        {
+          "modifier": "tconstruct:swiftstrike",
+          "weight": 1,
+          "max": 3,
+          "exceptions": [],
+          "message": "With countless strikes, you have mastered the balance of your axe. Your swings come faster now, cutting through enemies before they can even react. (+1 Swiftstrike)"
+        }
+      ]
+    }
+  ]
+}

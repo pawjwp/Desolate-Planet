@@ -1,0 +1,110 @@
+{
+  "values": [
+    {
+      "item": "tconstruct:dagger",
+      "source": [
+        "tleveling:damage_entity"
+      ],
+      "modifiers": [
+        {
+          "modifier": "tconstruct:enderference",
+          "weight": 2,
+          "max": 1,
+          "exceptions": [],
+          "message": "Your dagger rings with a frequency that tears at the fabric of the void itself. Struck targets find themselves anchored in this world, unable to teleport for a brief time. (+1 Enderference)"
+        },
+        {
+          "modifier": "tconstruct:fiery",
+          "weight": 3,
+          "max": 5,
+          "exceptions": [],
+          "message": "Your dagger breathes heat from somewhere deep within its edge. Each strike ignites what it touches, setting your targets ablaze. (+1 Fiery)"
+        },
+        {
+          "modifier": "tconstruct:freezing",
+          "weight": 3,
+          "max": 3,
+          "exceptions": [],
+          "message": "Your dagger carries a bitter, creeping cold. Each strike chills what it touches, slowing your targets and sapping their health. (+1 Freezing)"
+        },
+        {
+          "modifier": "tconstruct:insatiable",
+          "weight": 2,
+          "max": 3,
+          "exceptions": [],
+          "message": "Your dagger has developed a ravenous hunger, its edge sharpening with every hit. Each enemy struck feeds the blade... and makes it hungry for more. (+1 Insatiable)"
+        },
+        {
+          "modifier": "tconstruct:lacerating",
+          "weight": 2,
+          "max": 1,
+          "exceptions": [],
+          "message": "You have learned to strike viciously and deliberately. The wounds you inflict leave your targets bleeding, hurting them even if they manage to escape your grasp. (+1 Lacerating)"
+        },
+        {
+          "modifier": "tconstruct:necrotic",
+          "weight": 2,
+          "max": 5,
+          "exceptions": [],
+          "message": "Something dark and parasitic has seeped into your blade. Each critical wound you inflict siphons a sliver of stolen life into your veins. (+1 Necrotic)"
+        },
+        {
+          "modifier": "tconstruct:pierce",
+          "weight": 3,
+          "max": 3,
+          "exceptions": [],
+          "message": "With practice, you\u0027ve grown precise enough with your dagger to strike through your targets\u0027 defenses. Your hits slip between the cracks, bypassing some of your enemies\u0027 armor. (+1 Pierce)"
+        },
+        {
+          "modifier": "tconstruct:preserved",
+          "weight": 2,
+          "max": 3,
+          "exceptions": [],
+          "message": "Through careful use and growing familiarity, you\u0027ve learned to work with the grain of your dagger rather than against it. It holds together longer now, and mends more easily. (+1 Preserved)"
+        },
+        {
+          "modifier": "tconstruct:raging",
+          "weight": 2,
+          "max": 3,
+          "exceptions": [],
+          "message": "Your dagger itself seems to mirror your desperation. The closer you are to death, the more savagely it strikes. (+1 Raging)"
+        },
+        {
+          "modifier": "tconstruct:reinforced",
+          "weight": 10,
+          "max": 5,
+          "exceptions": [],
+          "message": "Long hours of use have tempered your dagger beyond how it was forged. Its edge holds firmer now, less likely to wear with each strike you land. (+1 Reinforced)"
+        },
+        {
+          "modifier": "tconstruct:severing",
+          "weight": 5,
+          "max": 3,
+          "exceptions": [],
+          "message": "You have learned to deal your killing blows with surgical precision. Slain enemies are more likely to leave their heads behind. (+1 Severing)"
+        },
+        {
+          "modifier": "tconstruct:sharpness",
+          "weight": 20,
+          "max": 5,
+          "exceptions": [],
+          "message": "Countless swings have honed your technique, and your dagger\u0027s edge along with it. It cuts deeper now, every hit landing harder. (+1 Sharpness)"
+        },
+        {
+          "modifier": "tconstruct:smite",
+          "weight": 8,
+          "max": 5,
+          "exceptions": [],
+          "message": "Combat against the risen dead has anointed your dagger with a sense of holy purpose. It now strikes the undead with a newfound fury. (+1 Smite)"
+        },
+        {
+          "modifier": "tconstruct:swiftstrike",
+          "weight": 8,
+          "max": 3,
+          "exceptions": [],
+          "message": "With countless strikes, you have mastered the balance of your dagger. Your swings come faster now, cutting through enemies before they can even react. (+1 Swiftstrike)"
+        }
+      ]
+    }
+  ]
+}

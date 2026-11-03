@@ -1,0 +1,96 @@
+{
+  "values": [
+    {
+      "item": "tconstruct:longbow",
+      "source": [
+        "tleveling:damage_entity"
+      ],
+      "modifiers": [
+        {
+          "modifier": "tconstruct:holy",
+          "weight": 8,
+          "max": 5,
+          "exceptions": [],
+          "message": "Combat against the risen dead has anointed your longbow with a sense of holy purpose. It now strikes the undead with a newfound fury.  (+1 Holy)"
+        },
+        {
+          "modifier": "tconstruct:insatiable",
+          "weight": 2,
+          "max": 3,
+          "exceptions": [],
+          "message": "Your longbow has developed a ravenous hunger, its strikes sharpening with every hit. Each arrow that finds its mark feeds it... and makes it hungry for more. (+1 Insatiable)"
+        },
+        {
+          "modifier": "tconstruct:lacerating",
+          "weight": 2,
+          "max": 3,
+          "exceptions": [],
+          "message": "You have learned to strike viciously and deliberately. The wounds you inflict leave your targets bleeding, hurting them even if they manage to escape your grasp. (+1 Lacerating)"
+        },
+        {
+          "modifier": "tconstruct:maintained",
+          "weight": 3,
+          "max": 3,
+          "exceptions": [],
+          "message": "You have meticulously maintained your longbow, and your careful attention has paid off. As long as it stays in good repair, your arrows will fly swifter. (+1 Maintained)"
+        },
+        {
+          "modifier": "tconstruct:momentum",
+          "weight": 2,
+          "max": 3,
+          "exceptions": [],
+          "message": "You have learned the rhythm of your longbow, each shot feeding into the next with greater ease. Every arrow you loose quickens the next draw, building a cadence that grows faster the longer you keep firing. (+1 Momentum)"
+        },
+        {
+          "modifier": "tconstruct:pierce",
+          "weight": 5,
+          "max": 3,
+          "exceptions": [],
+          "message": "With practice, you\u0027ve grown precise enough with your longbow to strike through your targets\u0027 defenses. Your arrows slip between the cracks, bypassing some of your enemies\u0027 armor. (+1 Pierce)"
+        },
+        {
+          "modifier": "tconstruct:power",
+          "weight": 20,
+          "max": 5,
+          "exceptions": [],
+          "message": "Countless draws have honed your technique, and your longbow\u0027s limbs along with it. Your arrows strike deeper now, every hit landing with greater force. (+1 Power)"
+        },
+        {
+          "modifier": "tconstruct:preserved",
+          "weight": 3,
+          "max": 3,
+          "exceptions": [],
+          "message": "Through careful use and growing familiarity, you\u0027ve learned to work with the grain of your longbow rather than against it. It holds together longer now, and mends more easily. (+1 Preserved)"
+        },
+        {
+          "modifier": "tconstruct:quick_charge",
+          "weight": 5,
+          "max": 4,
+          "exceptions": [],
+          "message": "After countless arrows nocked, you have mastered the draw of your longbow. Your shots come faster now, loosing before your targets can even react. (+1 Quick Charge)"
+        },
+        {
+          "modifier": "tconstruct:raging",
+          "weight": 2,
+          "max": 3,
+          "exceptions": [],
+          "message": "Your longbow itself seems to mirror your desperation. The closer you are to death, the more savagely it strikes. (+1 Raging)"
+        },
+        {
+          "modifier": "tconstruct:reinforced",
+          "weight": 10,
+          "max": 5,
+          "exceptions": [],
+          "message": "Draw after draw, the limbs of your longbow have settled into something more resilient. Its shape holds firmer now, less likely to fray with each arrow you loose. (+1 Reinforced)"
+        },
+        {
+          "modifier": "tconstruct:unburdened",
+          "weight": 2,
+          "max": 3,
+          "exceptions": [],
+          "message": "You\u0027ve learned to draw without bracing, to aim without planting. You stay lighter on your feet even at full draw. (+1 Unburdened)"
+        }
+      ]
+    }
+  ]
+}

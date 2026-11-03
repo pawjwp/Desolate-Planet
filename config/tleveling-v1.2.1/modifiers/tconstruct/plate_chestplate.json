@@ -1,0 +1,124 @@
+{
+  "values": [
+    {
+      "item": "tconstruct:plate_chestplate",
+      "source": [
+        "tleveling:take_damage"
+      ],
+      "modifiers": [
+        {
+          "modifier": "tconstruct:blast_protection",
+          "weight": 2,
+          "max": 5,
+          "exceptions": [],
+          "message": "You\u0027ve walked through enough explosions to know how to brace for them. Your chestplate absorbs the shockwave better now, sparing you from the worst of the blast. (+1 Blast Protection)"
+        },
+        {
+          "modifier": "tconstruct:consecrated",
+          "weight": 5,
+          "max": 5,
+          "exceptions": [],
+          "message": "Combat against the risen dead has anointed your chestplate with a sense of holy purpose. It now resists strikes from the undead with a newfound righteousness. (+1 Consecrated)"
+        },
+        {
+          "modifier": "tconstruct:ductile",
+          "weight": 3,
+          "max": 3,
+          "exceptions": [],
+          "message": "Your chestplate has been stressed and shaped by the forces it\u0027s endured, and come out tougher for it. It bends where it once would crack, increasing both its durability and toughness. (+1 Ductile)"
+        },
+        {
+          "modifier": "tconstruct:freezing",
+          "weight": 5,
+          "max": 3,
+          "exceptions": [],
+          "message": "Your chestplate radiates a bitter cold that erupts on impact. Strikes against you chill the attacker, slowing them and sapping their health. (+1 Freezing)"
+        },
+        {
+          "modifier": "tconstruct:haste",
+          "weight": 3,
+          "max": 3,
+          "exceptions": [],
+          "message": "The familiar weight of your chestplate has become a comfort rather than a burden. Its presence steadies your hands, granting a boost to mining speed on any tool you hold. (+1 Haste)"
+        },
+        {
+          "modifier": "tconstruct:kinetic",
+          "weight": 3,
+          "max": 3,
+          "exceptions": [],
+          "message": "You\u0027ve learned to channel the shock of incoming blows into a surge of force. Your attack damage is briefly boosted each time you take a hit. (+1 Kinetic)"
+        },
+        {
+          "modifier": "tconstruct:maintained",
+          "weight": 3,
+          "max": 3,
+          "exceptions": [],
+          "message": "You have meticulously maintained your chestplate, and your careful attention has paid off. As long as it stays in good repair, your chestplate will be more resilient against attack. (+1 Maintained)"
+        },
+        {
+          "modifier": "tconstruct:melee_protection",
+          "weight": 5,
+          "max": 5,
+          "exceptions": [],
+          "message": "You\u0027ve learned to read a swing before it lands and shift your weight to meet it. Your chestplate catches blades better now, blunting the force of melee strikes. (+1 Melee Protection)"
+        },
+        {
+          "modifier": "tconstruct:preserved",
+          "weight": 3,
+          "max": 3,
+          "exceptions": [],
+          "message": "Through careful use and growing familiarity, you\u0027ve learned to move in your chestplate rather than grinding it against itself. It holds together longer now, and mends more easily. (+1 Preserved)"
+        },
+        {
+          "modifier": "tconstruct:projectile_protection",
+          "weight": 3,
+          "max": 5,
+          "exceptions": [],
+          "message": "You\u0027ve grown attuned to the whistle of incoming fire and learned to angle away from it. Your chestplate catches arrows better now, turning direct hits into glancing blows. (+1 Projectile Protection)"
+        },
+        {
+          "modifier": "tconstruct:protection",
+          "weight": 10,
+          "max": 5,
+          "exceptions": [],
+          "message": "Experience has taught you where to take a hit and how to roll with one you can\u0027t avoid. Your chestplate absorbs damage better now, reducing harm from all sources. (+1 Protection)"
+        },
+        {
+          "modifier": "tconstruct:recurrent_protection",
+          "weight": 2,
+          "max": 3,
+          "exceptions": [],
+          "message": "Your reflexes heighten and your resolve hardens in response to crisis. For a brief moment after taking a hit, your chestplate braces against the next blow, reducing the damage you take. (+1 Recurrent Protection)"
+        },
+        {
+          "modifier": "tconstruct:reinforced",
+          "weight": 10,
+          "max": 5,
+          "exceptions": [],
+          "message": "Dent by dent, your chestplate has settled into something stronger than its original form. It resists wear more stubbornly now, less likely to take lasting damage from blows. (+1 Reinforced)"
+        },
+        {
+          "modifier": "tconstruct:scorch_protection",
+          "weight": 3,
+          "max": 3,
+          "exceptions": [],
+          "message": "You\u0027ve faced enough creatures born of fire to know how they burn. Your chestplate has been tempered by their particular heat, reducing the damage they deal. (+1 Scorch Protection)"
+        },
+        {
+          "modifier": "tconstruct:thorns",
+          "weight": 3,
+          "max": 3,
+          "exceptions": [],
+          "message": "The pattern of wear on your chestplate has left jagged edges and sharp ridges that punish contact. Anything that strikes you will regret the attempt. (+1 Thorns)"
+        },
+        {
+          "modifier": "tconstruct:vital_protection",
+          "weight": 1,
+          "max": 3,
+          "exceptions": [],
+          "message": "Your chestplate itself seems to mirror your desperation. The closer you are to death, the greater protection it offers. (+1 Vital Protection)"
+        }
+      ]
+    }
+  ]
+}

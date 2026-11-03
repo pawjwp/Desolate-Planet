@@ -1,0 +1,124 @@
+{
+  "values": [
+    {
+      "item": "tconstruct:plate_boots",
+      "source": [
+        "tleveling:take_damage"
+      ],
+      "modifiers": [
+        {
+          "modifier": "tconstruct:blast_protection",
+          "weight": 2,
+          "max": 5,
+          "exceptions": [],
+          "message": "You\u0027ve walked through enough explosions to know how to brace for them. Your boots absorb the shockwave better now, sparing you from the worst of the blast. (+1 Blast Protection)"
+        },
+        {
+          "modifier": "tconstruct:consecrated",
+          "weight": 5,
+          "max": 5,
+          "exceptions": [],
+          "message": "Combat against the risen dead have anointed your boots with a sense of holy purpose. They now resist strikes from the undead with a newfound righteousness. (+1 Consecrated)"
+        },
+        {
+          "modifier": "tconstruct:ductile",
+          "weight": 3,
+          "max": 3,
+          "exceptions": [],
+          "message": "Your boots have been stressed and shaped by the forces they\u0027ve endured, and come out tougher for it. They bends where they once would crack, increasing both their durability and toughness. (+1 Ductile)"
+        },
+        {
+          "modifier": "tconstruct:feather_falling",
+          "weight": 5,
+          "max": 2,
+          "exceptions": [],
+          "message": "Your boots have absorbed the shock of countless landings, and you\u0027ve learned to spread the impact of each fall. Your landings are softer now, reducing the damage you take from hitting the ground. (+1 Feather Falling)"
+        },
+        {
+          "modifier": "tconstruct:freezing",
+          "weight": 5,
+          "max": 3,
+          "exceptions": [],
+          "message": "Your boots radiate a bitter cold that erupts on impact. Strikes against you chill the attacker, slowing them and sapping their health. (+1 Freezing)"
+        },
+        {
+          "modifier": "tconstruct:kinetic",
+          "weight": 3,
+          "max": 3,
+          "exceptions": [],
+          "message": "You\u0027ve learned to channel the shock of incoming blows into a surge of force. Your attack damage is briefly boosted each time you take a hit. (+1 Kinetic)"
+        },
+        {
+          "modifier": "tconstruct:maintained",
+          "weight": 3,
+          "max": 3,
+          "exceptions": [],
+          "message": "You have meticulously maintained your boots, and your careful attention has paid off. As long as they stay in good repair, your boots will be more resilient against attack. (+1 Maintained)"
+        },
+        {
+          "modifier": "tconstruct:melee_protection",
+          "weight": 5,
+          "max": 5,
+          "exceptions": [],
+          "message": "You\u0027ve learned to read a swing before it lands and shift your weight to meet it. Your boots catch blades better now, blunting the force of melee strikes. (+1 Melee Protection)"
+        },
+        {
+          "modifier": "tconstruct:preserved",
+          "weight": 3,
+          "max": 3,
+          "exceptions": [],
+          "message": "Through careful use and growing familiarity, you\u0027ve learned to move in your boots rather than grinding them against themselves. They hold together longer now, and mend more easily. (+1 Preserved)"
+        },
+        {
+          "modifier": "tconstruct:projectile_protection",
+          "weight": 3,
+          "max": 5,
+          "exceptions": [],
+          "message": "You\u0027ve grown attuned to the whistle of incoming fire and learned to angle away from it. Your boots catch arrows better now, turning direct hits into glancing blows. (+1 Projectile Protection)"
+        },
+        {
+          "modifier": "tconstruct:protection",
+          "weight": 10,
+          "max": 5,
+          "exceptions": [],
+          "message": "Experience has taught you where to take a hit and how to roll with one you can\u0027t avoid. Your boots absorb damage better now, reducing harm from all sources. (+1 Protection)"
+        },
+        {
+          "modifier": "tconstruct:recurrent_protection",
+          "weight": 2,
+          "max": 3,
+          "exceptions": [],
+          "message": "Your reflexes heighten and your resolve hardens in response to crisis. For a brief moment after taking a hit, your boots brace against the next blow, reducing the damage you take. (+1 Recurrent Protection)"
+        },
+        {
+          "modifier": "tconstruct:reinforced",
+          "weight": 10,
+          "max": 5,
+          "exceptions": [],
+          "message": "Dent by dent, your boots have settled into something stronger than their original form. They resists wear more stubbornly now, less likely to take lasting damage from blows. (+1 Reinforced)"
+        },
+        {
+          "modifier": "tconstruct:scorch_protection",
+          "weight": 3,
+          "max": 3,
+          "exceptions": [],
+          "message": "You\u0027ve faced enough creatures born of fire to know how they burn. Your boots have been tempered by their particular heat, reducing the damage they deal. (+1 Scorch Protection)"
+        },
+        {
+          "modifier": "tconstruct:thorns",
+          "weight": 3,
+          "max": 3,
+          "exceptions": [],
+          "message": "The pattern of wear on your boots have left jagged edges and sharp ridges that punish contact. Anything that strikes you will regret the attempt. (+1 Thorns)"
+        },
+        {
+          "modifier": "tconstruct:vital_protection",
+          "weight": 1,
+          "max": 3,
+          "exceptions": [],
+          "message": "Your boots themself seem to mirror your desperation. The closer you are to death, the greater protection they offer. (+1 Vital Protection)"
+        }
+      ]
+    }
+  ]
+}

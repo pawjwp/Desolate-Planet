@@ -1,0 +1,61 @@
+{
+  "values": [
+    {
+      "item": "tconstruct:mattock",
+      "source": [
+        "tleveling:break_block"
+      ],
+      "modifiers": [
+        {
+          "modifier": "tconstruct:airborne",
+          "weight": 3,
+          "max": 5,
+          "exceptions": [],
+          "message": "You\u0027ve grown so familiar with the swing of your mattock that even with your feet off the ground, your strikes land cleanly. The air beneath you no longer hinders your swing. (+1 Airborne)"
+        },
+        {
+          "modifier": "tconstruct:haste",
+          "weight": 16,
+          "max": 5,
+          "exceptions": [],
+          "message": "With countless strikes, you have mastered the balance of your mattock. Your swings come faster now, with stone and earth giving way before you can even register the impact. (+1 Haste)"
+        },
+        {
+          "modifier": "tconstruct:magnetic",
+          "weight": 3,
+          "max": 1,
+          "exceptions": [],
+          "message": "After breaking countless blocks, your mattock has begun to hum with a quiet pull. Debris is drawn toward you now, rather than scattering to the ground. (+1 Magnetic)"
+        },
+        {
+          "modifier": "tconstruct:maintained",
+          "weight": 3,
+          "max": 3,
+          "exceptions": [],
+          "message": "You have meticulously maintained your mattock, and your careful attention has paid off. As long as it stays in good repair, your mining will be swifter. (+1 Maintained)"
+        },
+        {
+          "modifier": "tconstruct:momentum",
+          "weight": 3,
+          "max": 5,
+          "exceptions": [],
+          "message": "You have learned the rhythm of your mattock, each swing feeding into the next with greater ease. Every block you shatter quickens the next swing, building a cadence that grows faster the longer you keep mining. (+1 Momentum)"
+        },
+        {
+          "modifier": "tconstruct:preserved",
+          "weight": 3,
+          "max": 3,
+          "exceptions": [],
+          "message": "Through careful use and growing familiarity, you\u0027ve learned to work with the grain of your mattock rather than against it. It holds together longer now, and mends more easily. (+1 Preserved)"
+        },
+        {
+          "modifier": "tconstruct:reinforced",
+          "weight": 8,
+          "max": 5,
+          "exceptions": [],
+          "message": "Long hours of use have tempered your mattock beyond how it was forged. Its edge holds firmer now, less likely to wear with each strike you land. (+1 Reinforced)"
+        }
+      ]
+    }
+  ]
+}
