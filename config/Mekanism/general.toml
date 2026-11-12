@@ -148,7 +148,7 @@
 		#Range: 1 ~ 512
 		maxPumpRange = 80
 		#If enabled makes Water and Heavy Water blocks be removed from the world on pump.
-		pumpWaterSources = false
+		pumpWaterSources = true
 		#Fluidic Plenisher stops after this many blocks.
 		#Range: 1 ~ 1000000
 		maxPlenisherNodes = 4000
