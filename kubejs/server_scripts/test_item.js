@@ -1,4 +1,4 @@
-const ThirstCapabilities = Java.loadClass('dev.ghen.thirst.foundation.common.capability.ModCapabilities')
+const ThirstCapabilities = Java.loadClass('cn.mlus.thirst.foundation.common.capability.ModCapabilities')
 
 ItemEvents.rightClicked('kubejs:test_item', (e) => {
     // run on server for player

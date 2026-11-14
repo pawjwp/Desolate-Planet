@@ -1,4 +1,7 @@
 ServerEvents.recipes(event => {
+    const ThirstHelper = Java.loadClass('cn.mlus.thirst.api.ThirstHelper');
+    const CompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag');
+
     // Filter recipes
     event.shaped(
         Item.of('kubejs:filter', 1),
@@ -37,10 +40,7 @@ ServerEvents.recipes(event => {
                 // If potion data is present, ensure it is the same as the inserted fluid
                 if (inputNBT.Potion && inputNBT.Potion !== 'minecraft:water') return;
 
-                let current_purity = 2;
-                if (inputNBT && inputNBT.Purity !== undefined) {
-                    current_purity = inputNBT.Purity;
-                }
+                const current_purity = ThirstHelper.getPurity(container_input);
 
                 // Reject if purity is not between 0 and 2 (3 is valid but does not need further purification)
                 if (current_purity < 0 || current_purity >= 3) return;
@@ -72,8 +72,7 @@ ServerEvents.recipes(event => {
         .modifyResult((grid, result) => {
             const bucket = grid.find(Ingredient.of('minecraft:water_bucket'));
             if (!bucket) return;
-            const nbtTag = bucket.nbt || new CompoundTag();
-            const purity = nbtTag.Purity !== undefined ? nbtTag.Purity : 2;
+            const purity = ThirstHelper.getPurity(bucket);
             return Item.of('minecraft:potion', 4, `{Potion:"minecraft:water",Purity:${purity}}`).strongNBT();
         })
         .id('kubejs:water_bucket_to_bottles');

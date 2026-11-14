@@ -1,4 +1,4 @@
-// const ThirstCapabilities = Java.loadClass('dev.ghen.thirst.foundation.common.capability.ModCapabilities')
+// const ThirstCapabilities = Java.loadClass('cn.mlus.thirst.foundation.common.capability.ModCapabilities')
 // const CuriosCapabilities = Java.loadClass('com.prunoideae.powerfuljs.capabilities.forge.mods.curios.CapabilitiesCurios')
 
 StartupEvents.registry('item', function (event) {
