@@ -36,6 +36,8 @@
 	handDrinkingQuenched = 2
 	#Whether extra hydration will convert to quenched
 	ExtraHydrationConvertToQuenched = true
+	#Whether purity system is enabled. When disabled, no NBT purity tags will be added and no purity effects will apply
+	enablePurity = true
 
 [World]
 	#Y level above which water has 1 more level of purification by default (i.e Mountains)
@@ -46,8 +48,6 @@
 	runningWaterPurificationAmount = 1
 
 ["Purity-related Effects"]
-	#Purity for drinks that normally have purity but for whatever reason don't have a value set
-	defaultPurity = 2
 	#Whether player should gain hydration even if they recieved a purity-related debuff
 	quenchThirstWhenDebuffed = true
 	#% of getting poisoned after drinking dirty water

@@ -1,0 +1,13 @@
+name = "Thirst Was Reclaimed"
+filename = "ThirstWasReclaimed-1.20.1-3.0.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/B9HAFlgU/versions/gnEJzQTu/ThirstWasReclaimed-1.20.1-3.0.5.jar"
+hash-format = "sha512"
+hash = "b80caef1f7e2d3c925338c239ddc67c0c8cc51a55d6b2dc8659d4b22384024308fda2ba12434fe0b18967e85abb9cab983fb269f264e03f81850cdec4b35dd2c"
+
+[update]
+[update.modrinth]
+mod-id = "B9HAFlgU"
+version = "gnEJzQTu"
