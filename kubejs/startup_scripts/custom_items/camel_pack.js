@@ -272,6 +272,11 @@ function registerCamelPack(event, config) {
                         default:
                             break
                     }
+
+                    // remove the fluid once it's all been drunk
+                    if (stack.nbt.contains('Fluid') && stack.nbt.get('Fluid').getInt('Amount') <= 0) {
+                        stack.nbt.remove('Fluid')
+                    }
                 })
         )
         // durability bar based on tank amount
