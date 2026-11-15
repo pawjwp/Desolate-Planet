@@ -679,7 +679,7 @@
 
   "hqm.quest.technological_revolution.conduits.name": "그건 도관의 꿈일지 몰라",
   "hqm.quest.technological_revolution.conduits.desc": "산업화를 더욱 진행시키려면 물품, 액체, 에너지를 이동시켜야 합니다. 이제 Conduit 공사를 시작할 시간입니다.",
-  "hqm.quest.technological_revolution.conduits.task.0.long_desc": "Conduit은 conduit binder와 기타 재료로 만들어집니다. Conduit 설정은 입출력 인터페이스를 우클릭하거나 렌치를 들고 우클릭하여 빠르게 조정할 수 있습니다.\n경고: EnderIO와 Thirst 모드의 버그로 인해 대부분의 물은 유체 도관을 통해 옮길 수 없습니다. 다른 액체는 가능하지만, 물을 옮길 때는 다른 모드 전송 방법을 사용하는 것이 좋습니다.",
+  "hqm.quest.technological_revolution.conduits.task.0.long_desc": "Conduit은 conduit binder와 기타 재료로 만들어집니다. Conduit 설정은 입출력 인터페이스를 우클릭하거나 렌치를 들고 우클릭하여 빠르게 조정할 수 있습니다.",
 
   "hqm.quest.technological_revolution.manual_alloying.name": "시끄러운 문제",
   "hqm.quest.technological_revolution.manual_alloying.desc": "합금은 기술 혁명의 필수적인 부분입니다. 표준적인 합금 방법은 금속을 녹여 액체로 만든 다음, 이 액체들을 서로 섞는 것입니다. 하지만 이를 위해서는 고온의 열기가 필요합니다. 만약 금속을 가루로 만들 수 있다면, 액체로 녹일 필요가 없습니다. 대신, 금속들을 손으로 섞은 다음, 그 가루를 다시 녹여 주괴로 만들 수 있습니다.",

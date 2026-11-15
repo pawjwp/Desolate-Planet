@@ -206,8 +206,6 @@
   "tooltip.desolate_planet.gadget_config": "Configura manteniendo presionada la tecla %s. Mantén %s presionado para ver la configuración actual.",
   "tooltip.desolate_planet.key_shift": "shift",
   "tooltip.desolate_planet.vanilla_tool_disabled": "Este item no es funcional. Por favor usá herramientas de Tinkers Construct en su lugar.",
-  "tooltip.desolate_planet.enderio_water_bug_part1": "%sDebido a un bug con EnderIO y Thirst, la mayoría de las fuentes de %s no se pueden transferir con conductos de fluido.",
-  "tooltip.desolate_planet.enderio_water_bug_part2": "Otros líquidos funcionarán, pero recomendamos usar otros métodos de transferencia moddeados para mover %s.",
 
   "info.exdeorum.witch_water": "El agua de brujas se obtiene poniendo agua en un barril sobre micelio. Más micelio acelera el proceso. Un barril con agua de brujas hara crecer setas en el micelio cercano."
 }

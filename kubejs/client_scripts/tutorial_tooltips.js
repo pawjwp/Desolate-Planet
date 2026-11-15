@@ -471,17 +471,4 @@ ItemEvents.tooltip(event => {
             text.add(1, Text.translate("tooltip.desolate_planet.vanilla_tool_disabled").darkRed());
         });
     });
-
-    // Bug warnings:
-    [
-        "enderio:fluid_conduit",
-        "enderio:pressurized_fluid_conduit",
-        "enderio:ender_fluid_conduit"
-    ].forEach(tool => {
-        event.addAdvanced(tool, (item, advanced, text) => {
-            // Remove from quest info when fixed
-            text.add(1, Text.translate("tooltip.desolate_planet.enderio_water_bug_part1", Text.translate("tooltip.desolate_planet.warning_prefix").red(), Text.translate("block.minecraft.water").gray().italic(true)).gray());
-            text.add(2, Text.translate("tooltip.desolate_planet.enderio_water_bug_part2", Text.translate("block.minecraft.water").gray().italic(true)).gray());
-        });
-    });
 });

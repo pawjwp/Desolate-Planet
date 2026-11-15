@@ -682,7 +682,7 @@
 
   "hqm.quest.technological_revolution.conduits.name": "Sueños de Tuberías",
   "hqm.quest.technological_revolution.conduits.desc": "Para mayor industrialización, necesitarás mover items, fluidos, y energía alrededor. Es hora de configurar las tuberías.",
-  "hqm.quest.technological_revolution.conduits.task.0.long_desc": "Los conductos se hacen de conduit binder y sus respectivos materiales. Puedes cambiar las configuraciones de conducto haciendo clic derecho en su interfaz I/O o haciendo clic derecho con una llave inglesa para hacer ajustes rápidos.\nAdvertencia: Debido a un bug con EnderIO y Thirst, la mayoría de las fuentes de agua no pueden ser transferidas por conductos de fluido. Otros líquidos funcionarán, pero recomendamos usar otros métodos de transferencia mods para mover agua.",
+  "hqm.quest.technological_revolution.conduits.task.0.long_desc": "Los conductos se hacen de conduit binder y sus respectivos materiales. Puedes cambiar las configuraciones de conducto haciendo clic derecho en su interfaz I/O o haciendo clic derecho con una llave inglesa para hacer ajustes rápidos.",
 
   "hqm.quest.technological_revolution.manual_alloying.name": "Stirring Up Trouble",
   "hqm.quest.technological_revolution.manual_alloying.desc": "La aleación es una parte esencial de la revolución tecnológica. El método estándar de aleación es fundiendo los metales en un líquido y mezclando los líquidos juntos. Sin embargo, necesitas calor extremo para eso. Si puedes triturar metales en polvo no necesitas fundirlos completamente a un líquido. En su lugar, puedes simplemente mezclar los metales juntos a mano y fundir el polvo resultante de vuelta en lingotes.",

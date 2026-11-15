@@ -682,7 +682,7 @@
 
   "hqm.quest.technological_revolution.conduits.name": "Pipe Dreams",
   "hqm.quest.technological_revolution.conduits.desc": "For further industrialization, you'll need to move items, fluids, and energy around. Time to set up the plumbing.",
-  "hqm.quest.technological_revolution.conduits.task.0.long_desc": "Conduits are made from conduit binder and their respective materials. You can change conduit settings by right-clicking their I/O interface or right-clicking with a wrench to make quick adjustments.\nWarning: Due to a bug with EnderIO and Thirst, most sources of water are unable to be transferred by fluid conduits. Other liquids will work, but we recommend using other modded transfer methods for moving water.",
+  "hqm.quest.technological_revolution.conduits.task.0.long_desc": "Conduits are made from conduit binder and their respective materials. You can change conduit settings by right-clicking their I/O interface or right-clicking with a wrench to make quick adjustments.",
 
   "hqm.quest.technological_revolution.manual_alloying.name": "Stirring Up Trouble",
   "hqm.quest.technological_revolution.manual_alloying.desc": "Alloying is an essential part of the technological revolution. The standard method of alloying is by melting the metals into a liquid and mixing the liquids together. However, you need extreme heat for that. If you can crush metals into dust, you don't need to melt them all the way to a liquid. Instead, you can just mix the metals together by hand and smelt the resulting dust back into ingots.",
