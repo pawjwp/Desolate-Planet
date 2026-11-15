@@ -110,6 +110,11 @@ ServerEvents.tags('block', event => {
     )
 });
 
+ServerEvents.tags('entity_type', event => {
+    event.removeAll('tconstruct:spawns_with/battle_sign')
+    event.add('tconstruct:spawns_with/battle_sign', 'minecraft:piglin_brute')
+});
+
 ServerEvents.tags('fluid', event => {
 
     event.add('forge:ender',
