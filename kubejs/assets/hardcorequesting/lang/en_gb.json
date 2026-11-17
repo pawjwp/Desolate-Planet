@@ -41,7 +41,7 @@
   "hqm.quest.basic_survival.acceptable_water.desc": "Dirty water may help you in a pinch, but for long term survival, you'll need to purify it.",
   "hqm.quest.basic_survival.acceptable_water.task.0.long_desc": "The easiest way to purify water is with some fire. Put a dirty water bottle into a furnace, apply some heat, and you'll get clean, drinkable water. You can also make acceptable water directly by melting organic matter.",
   "hqm.quest.basic_survival.purified_water.name": "Clean Bill of Health",
-  "hqm.quest.basic_survival.purified_water.desc": "Purifying using with fire can provide a lot of clean water, but it works slowly. For a faster and more portable method, you can craft water filters.",
+  "hqm.quest.basic_survival.purified_water.desc": "Purifying with fire can provide a lot of clean water, but it works slowly. For a faster and more portable method, you can craft water filters.",
   "hqm.quest.basic_survival.purified_water.task.0.long_desc": "Water filters can be crafted with water bottles or buckets to purify them by one level.",
   "hqm.quest.basic_survival.camel_pack.name": "The Last Straw",
   "hqm.quest.basic_survival.camel_pack.desc": "Desert survivors have long made use of portable water reservoirs for hydration. The most useful of which include a built-in straw that connects to the wearer's mouth, allowing them to drink whenever they would like.",
