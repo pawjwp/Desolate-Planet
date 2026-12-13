@@ -423,7 +423,7 @@ ServerEvents.tags('item', event => {
     // Removed until player unlocks rabbits
     event.add('desolate_planet:rabbit_sourced',
         'minecraft:cooked_rabbit',
-        'minecraft:raw_rabbit',
+        'minecraft:rabbit',
         'minecraft:rabbit_stew',
     )
 
@@ -744,6 +744,21 @@ PlayerEvents.inventoryChanged(event => {
         ].forEach(item => {
             if (event.player.inventory.contains(item)) AStages.addStageToPlayer('fish', event.player);
         });
+    }
+
+    // Grants any_animal once the player has any of the animal stages above
+    if (!AStages.playerHasStage('any_animal', event.player)) {
+        if ([
+            'eggs',
+            'milk',
+            'honey',
+            'beef',
+            'chicken',
+            'mutton',
+            'pork',
+            'rabbit',
+            'fish'
+        ].some(stage => AStages.playerHasStage(stage, event.player))) AStages.addStageToPlayer('any_animal', event.player);
     }
 
     if (!AStages.playerHasStage('kelp', event.player)) {
