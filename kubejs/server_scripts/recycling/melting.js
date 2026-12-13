@@ -1,5 +1,17 @@
 ServerEvents.recipes(event => {
 
+	const woods = [
+		'oak',
+		'spruce',
+		'birch',
+		'jungle',
+		'acacia',
+		'dark_oak',
+		'mangrove',
+		'cherry',
+		'crimson',
+		'warped'
+	]
 	const colors = [
 		'white',
 		'light_gray',
@@ -52,12 +64,15 @@ ServerEvents.recipes(event => {
 	melting(800, 30, 'refurbished_furniture:dark_stove', Fluid.of('tconstruct:molten_iron', 540), [Fluid.of('tconstruct:molten_glass', 500)])
 	melting(800, 30, 'refurbished_furniture:light_range_hood', Fluid.of('tconstruct:molten_iron', 180))
 	melting(800, 30, 'refurbished_furniture:dark_range_hood', Fluid.of('tconstruct:molten_iron', 180))
-	melting(800, 30, 'refurbished_furniture:light_light_switch', Fluid.of('tconstruct:molten_iron', 90))
-	melting(800, 30, 'refurbished_furniture:dark_light_switch', Fluid.of('tconstruct:molten_iron', 90))
-	melting(800, 30, 'refurbished_furniture:light_light_switch', Fluid.of('tconstruct:molten_iron', 90))
-	melting(800, 30, 'refurbished_furniture:dark_light_switch', Fluid.of('tconstruct:molten_iron', 90))
-	melting(800, 30, 'refurbished_furniture:light_ceiling_fan', Fluid.of('tconstruct:molten_iron', 90))
-	melting(800, 30, 'refurbished_furniture:dark_ceiling_fan', Fluid.of('tconstruct:molten_iron', 90))
+	melting(800, 30, 'refurbished_furniture:light_lightswitch', Fluid.of('tconstruct:molten_iron', 90))
+	melting(800, 30, 'refurbished_furniture:dark_lightswitch', Fluid.of('tconstruct:molten_iron', 90))
+	melting(800, 30, 'refurbished_furniture:light_ceiling_light', Fluid.of('tconstruct:molten_iron', 90))
+	melting(800, 30, 'refurbished_furniture:dark_ceiling_light', Fluid.of('tconstruct:molten_iron', 90))
+
+	woods.forEach(wood => {
+		melting(800, 30, 'refurbished_furniture:'+wood+'_light_ceiling_fan', Fluid.of('tconstruct:molten_iron', 180))
+		melting(800, 30, 'refurbished_furniture:'+wood+'_dark_ceiling_fan', Fluid.of('tconstruct:molten_iron', 180))
+	})
 
 	melting(800, 30, 'refurbished_furniture:frying_pan', Fluid.of('tconstruct:molten_iron', 180))
 	melting(800, 30, 'refurbished_furniture:television', Fluid.of('tconstruct:molten_iron', 360), [Fluid.of('tconstruct:molten_copper', 90), Fluid.of('tconstruct:molten_glass', 500)])
