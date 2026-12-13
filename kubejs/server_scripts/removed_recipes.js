@@ -38,8 +38,7 @@ ServerEvents.recipes(event => {
     event.remove({
         mod:
             [
-                "cgm",
-                "simplyjetpacks"
+                "cgm"
             ]
     });
 
