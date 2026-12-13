@@ -1,64 +1,63 @@
 ServerEvents.tags('block', event => {
     event.add('desolate_planet:oak_leaves',
         'minecraft:oak_leaves',
-        'immersiveweathering:oak_leaf_pile',
+        'immersive_weathering:oak_leaf_pile',
         '#chipped:oak_leaves'
     )
     event.add('desolate_planet:spruce_leaves',
         'minecraft:spruce_leaves',
-        'immersiveweathering:spruce_leaf_pile',
+        'immersive_weathering:spruce_leaf_pile',
         '#chipped:spruce_leaves'
     )
     event.add('desolate_planet:birch_leaves',
         'minecraft:birch_leaves',
-        'immersiveweathering:birch_leaf_pile',
+        'immersive_weathering:birch_leaf_pile',
         '#chipped:birch_leaves'
     )
     event.add('desolate_planet:jungle_leaves',
         'minecraft:jungle_leaves',
-        'immersiveweathering:jungle_leaf_pile'
+        'immersive_weathering:jungle_leaf_pile',
+        '#chipped:jungle_leaves'
     )
     event.add('desolate_planet:acacia_leaves',
         'minecraft:acacia_leaves',
-        'immersiveweathering:acacia_leaf_pile',
+        'immersive_weathering:acacia_leaf_pile',
         '#chipped:acacia_leaves'
     )
     event.add('desolate_planet:dark_oak_leaves',
         'minecraft:dark_oak_leaves',
-        'immersiveweathering:dark_oak_leaf_pile',
+        'immersive_weathering:dark_oak_leaf_pile',
         '#chipped:dark_oak_leaves'
     )
     event.add('desolate_planet:mangrove_leaves',
         'minecraft:mangrove_leaves',
-        'immersiveweathering:mangrove_leaf_pile',
-        '#chipped:mangrove_leaves'
+        'immersive_weathering:mangrove_leaf_pile'
     )
     event.add('desolate_planet:cherry_leaves',
         'minecraft:cherry_leaves',
-        'immersiveweathering:cherry_leaf_pile',
-        '#chipped:cherry_leaves'
+        'immersive_weathering:cherry_leaf_pile'
     )
     event.add('desolate_planet:azalea_leaves',
         'minecraft:azalea_leaves',
         'minecraft:flowering_azalea_leaves',
-        'immersiveweathering:azalea_leaf_pile',
-        'immersiveweathering:flowering_azalea_leaf_pile'
+        'immersive_weathering:azalea_leaf_pile',
+        'immersive_weathering:flowering_azalea_leaf_pile'
     )
     event.add('desolate_planet:rubberwood_leaves',
         'thermal:rubberwood_leaves',
-        'immersiveweathering:rubberwood_leaf_pile'
+        'immersive_weathering:thermal/rubberwood_leaf_pile'
     )
     event.add('desolate_planet:earth_slime_leaves',
         'tconstruct:earth_slime_leaves',
-        'immersiveweathering:earth_slime_leaf_pile'
+        'immersive_weathering:tconstruct/earth_slime_leaf_pile'
     )
     event.add('desolate_planet:sky_slime_leaves',
         'tconstruct:sky_slime_leaves',
-        'immersiveweathering:sky_slime_leaf_pile'
+        'immersive_weathering:tconstruct/sky_slime_leaf_pile'
     )
     event.add('desolate_planet:ender_slime_leaves',
         'tconstruct:ender_slime_leaves',
-        'immersiveweathering:ender_slime_leaf_pile'
+        'immersive_weathering:tconstruct/ender_slime_leaf_pile'
     )
 });
 
