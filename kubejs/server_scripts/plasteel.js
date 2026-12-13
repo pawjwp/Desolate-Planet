@@ -93,6 +93,24 @@ ServerEvents.recipes(event => {
           "nfm:white_modern_table",
           "nfm:yellow_modern_table",
 
+          "nfm:beige_television_stand",
+          "nfm:black_television_stand",
+          "nfm:blue_television_stand",
+          "nfm:brown_television_stand",
+          "nfm:cyan_television_stand",
+          "nfm:gray_television_stand",
+          "nfm:green_television_stand",
+          "nfm:light_blue_television_stand",
+          "nfm:light_gray_television_stand",
+          "nfm:lime_television_stand",
+          "nfm:magenta_television_stand",
+          "nfm:orange_television_stand",
+          "nfm:pink_television_stand",
+          "nfm:purple_television_stand",
+          "nfm:red_television_stand",
+          "nfm:white_television_stand",
+          "nfm:yellow_television_stand",
+
           "nfm:oven_dark",
           "nfm:oven_light",
           "nfm:oven_range_hood_dark",
@@ -100,8 +118,7 @@ ServerEvents.recipes(event => {
           "nfm:shower_head_dark",
           "nfm:shower_head_light",
           "nfm:sink_dark",
-          "nfm:sink_light",
-          "nfm:_television_stand"
+          "nfm:sink_light"
         ]
     },
     'minecraft:stone',
