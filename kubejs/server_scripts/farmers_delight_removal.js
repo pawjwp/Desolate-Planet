@@ -106,7 +106,7 @@ ServerEvents.recipes(event => {
             ' w '
         ],
         {
-            M: '#forge:milk',
+            B: '#forge:milk',
             w: 'minecraft:wheat'
         }
     ).id('desolate_planet:pie_crust_from_milk');

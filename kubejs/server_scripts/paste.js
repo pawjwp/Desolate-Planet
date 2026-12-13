@@ -23,7 +23,6 @@ ServerEvents.recipes(event => {
         'createaddition:crafting/large_connector_electrum',
         'createaddition:crafting/large_connector_gold',
         'createaddition:crafting/small_connector_copper',
-        'pneumaticcraft:pressure_chamber/capacitor', // not working, using datapack instead
         'sophisticatedstorage:packing_tape',
         'tconstruct:common/slime/sticky_piston',
         'tconstruct:tables/book_substitute'
@@ -115,7 +114,7 @@ ServerEvents.recipes(event => {
         type: 'create:splashing',
         ingredients: [
             {
-                tag: 'forge:flour/wheat'
+                tag: 'forge:dough_bases'
             }
         ],
         results: [
@@ -129,13 +128,13 @@ ServerEvents.recipes(event => {
         type: 'create:mixing',
         ingredients: [
             {
-                tag: 'forge:flour/wheat'
+                tag: 'forge:dough_bases'
             },
             {
-                tag: 'forge:flour/wheat'
+                tag: 'forge:dough_bases'
             },
             {
-                amount: 1000,
+                amount: 250,
                 fluid: 'minecraft:water',
                 nbt: {}
             }
@@ -152,10 +151,10 @@ ServerEvents.recipes(event => {
         type: 'create:mixing',
         ingredients: [
             {
-                tag: 'forge:flour/wheat'
+                tag: 'forge:dough_bases'
             },
             {
-                amount: 2000,
+                amount: 500,
                 fluid: 'minecraft:water',
                 nbt: {}
             }
@@ -175,7 +174,7 @@ ServerEvents.recipes(event => {
                 tag: 'forge:dough'
             },
             {
-                amount: 1000,
+                amount: 250,
                 fluid: 'minecraft:water',
                 nbt: {}
             }
