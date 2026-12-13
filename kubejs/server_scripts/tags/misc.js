@@ -27,10 +27,10 @@ ServerEvents.tags('item', event => {
         'enderio:fluid_conduit',
         'enderio:pressurized_fluid_conduit',
         'enderio:ender_fluid_conduit',
-        'mekanism:basic_pressurized_tube',
-        'mekanism:advanced_pressurized_tube',
-        'mekanism:elite_pressurized_tube',
-        'mekanism:ultimate_pressurized_tube',
+        'mekanism:basic_mechanical_pipe',
+        'mekanism:advanced_mechanical_pipe',
+        'mekanism:elite_mechanical_pipe',
+        'mekanism:ultimate_mechanical_pipe',
         'thermal:fluid_duct',
         'thermal:fluid_duct_windowed'
     )
