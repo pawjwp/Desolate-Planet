@@ -39,7 +39,6 @@ ServerEvents.recipes(event => {
         mod:
             [
                 "cgm",
-                "mob_grinding_utils",
                 "simplyjetpacks"
             ]
     });

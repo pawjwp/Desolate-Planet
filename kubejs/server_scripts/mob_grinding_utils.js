@@ -192,6 +192,39 @@ ServerEvents.recipes(event => {
         }
     ).id('desolate_planet:mob_grinding_utils/tinted_glass')
 
+    // XP Tap
+    event.remove({ id: 'mob_grinding_utils:recipe_xp_tap' })
+    event.shaped(
+        Item.of('mob_grinding_utils:xp_tap'),
+        [
+            'O ',
+            'CF',
+            'C '
+        ],
+        {
+            C: '#forge:ingots/compressed_iron',
+            F: '#desolate_planet:fluid_conduits',
+            O: '#forge:obsidian'
+        }
+    ).id('desolate_planet:mob_grinding_utils/xp_tap')
+
+    // XP Solidifier
+    event.remove({ id: 'mob_grinding_utils:recipe_solidifier' })
+    event.shaped(
+        Item.of('mob_grinding_utils:xpsolidifier'),
+        [
+            ' P ',
+            'RMR',
+            ' T '
+        ],
+        {
+            M: '#desolate_planet:machine_frame',
+            P: 'minecraft:piston',
+            R: 'thermal:redstone_servo',
+            T: 'mob_grinding_utils:tank'
+        }
+    ).id('desolate_planet:mob_grinding_utils/xp_solidifier')
+
 
 
     // Upgrades
@@ -403,4 +436,5 @@ ServerEvents.recipes(event => {
     // Now found in nuclear plant loot
     event.remove({ id: 'mob_grinding_utils:recipe_nutritious_feed' })
     event.remove({ id: 'mob_grinding_utils:recipe_cursed_feed' })
+    event.remove({ id: 'mob_grinding_utils:gm_chicken_feed' })
 })
